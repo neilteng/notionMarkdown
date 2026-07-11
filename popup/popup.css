@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+
+body {
+  width: 260px;
+  margin: 0;
+  padding: 14px 16px 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: rgb(55, 53, 47);
+  background: #fff;
+}
+
+.nmp-pop-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.nmp-pop-header h1 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.nmp-pop-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(55, 53, 47, 0.1);
+  cursor: pointer;
+}
+
+.nmp-pop-row input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.nmp-pop-hint {
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(55, 53, 47, 0.7);
+  margin: 8px 0 0;
+}
+
+.nmp-pop-footer {
+  margin-top: 12px;
+  font-size: 11px;
+  color: rgba(55, 53, 47, 0.45);
+  text-align: right;
+}

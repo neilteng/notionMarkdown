@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notion Markdown Preview</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="nmp-pop-header">
+      <img src="../icons/icon48.png" alt="" width="28" height="28" />
+      <h1>Markdown Preview</h1>
+    </header>
+
+    <label class="nmp-pop-row">
+      <span>Enable on Notion</span>
+      <input type="checkbox" id="nmp-enabled" />
+    </label>
+
+    <p class="nmp-pop-hint">
+      Set a Notion code block's language to <strong>Markdown</strong>, then use the
+      <em>Preview</em> button in the block's corner to render it in place.
+    </p>
+
+    <footer class="nmp-pop-footer">v0.1.0</footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

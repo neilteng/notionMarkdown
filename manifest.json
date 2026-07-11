@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Notion Markdown Preview",
+  "version": "0.1.0",
+  "description": "In-place rendered preview for Markdown code blocks in Notion. Toggle between raw markdown and rendered HTML right inside the block.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://*.notion.so/*",
+    "https://*.notion.com/*",
+    "https://*.notion.site/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.notion.so/*",
+        "https://*.notion.com/*",
+        "https://*.notion.site/*"
+      ],
+      "js": [
+        "vendor/marked.min.js",
+        "vendor/purify.min.js",
+        "src/notion-md.js",
+        "src/content.js"
+      ],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

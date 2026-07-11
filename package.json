@@ -1,0 +1,14 @@
+{
+  "name": "notion-markdown-preview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome MV3 extension: in-place rendered preview for Markdown code blocks in Notion.",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "commonjs",
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}
